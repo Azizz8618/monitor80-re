@@ -7,7 +7,9 @@ g05517 ifprio g05634 mvstack os_besm6 header
 
 FORTRAN = g02407 newsxx
 
-cmp.out: gold.dis silver.dis
+.PHONY: cmp.out
+
+cmp.out: gold.bin silver.bin
 	../tools/cmp.sh
 
 silver.dis: silver.bin chekjob.sym

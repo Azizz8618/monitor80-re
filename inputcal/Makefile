@@ -3,6 +3,8 @@ WORKVOL = 80
 MODULES = checcod cmcosy decoder e50_100 header \
 inputcal inputstar retswit table takecrd tester
 
+.PHONY: cmp.out
+
 cmp.out: gold.bin silver.bin
 	../tools/cmp.sh
 .cpp.o:
